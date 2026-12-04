@@ -1,0 +1,4 @@
+First,
+1. The Folder JotForm_Replacement is made inside the repo jurislpo which is one of the platform we want the the form managing platform to be connected.
+2. Also, make sure the primary file of the platform is JotForm_Replacement_Technical_Plan_v1.2.pdf is the main idea file from which the platform related guidance must be derived. 
+3. Apart from this JotForm_Replacement/Phases is the one too that have executional phase related to building the platform.
