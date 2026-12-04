@@ -10,3 +10,6 @@ forms-export/
 *.log
 .vercel
 coverage
+
+# Planning folder: kept in the working copy only, never published
+JotForm_Replacement/
